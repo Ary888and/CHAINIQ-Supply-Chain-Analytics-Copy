@@ -1,0 +1,7 @@
+{
+  "name": "CHAINIQ Enterprise Light",
+  "dataColors": ["#20BFA7", "#4C8DFF", "#F5B942", "#8B7CF6", "#F07878", "#39A0A3"],
+  "background": "#F4F7FB",
+  "foreground": "#15243A",
+  "tableAccent": "#20BFA7"
+}
