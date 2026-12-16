@@ -1,0 +1,11 @@
+-- Create these individually in Power BI (table: supply_chain_data)
+Total Units Sold = SUM(supply_chain_data[Units_Sold])
+Total Inventory Units = SUM(supply_chain_data[Inventory_Level])
+Total Inventory Value = SUMX(supply_chain_data,supply_chain_data[Inventory_Level]*supply_chain_data[Unit_Cost])
+Average Lead Time (Days) = AVERAGE(supply_chain_data[Supplier_Lead_Time_Days])
+Below Reorder Point Records = CALCULATE(COUNTROWS(supply_chain_data),FILTER(supply_chain_data,supply_chain_data[Inventory_Level]<supply_chain_data[Reorder_Point]))
+Below Reorder Point % = DIVIDE([Below Reorder Point Records],COUNTROWS(supply_chain_data),0)
+Total Order Quantity = SUM(supply_chain_data[Order_Quantity])
+Total Forecast = SUM(supply_chain_data[Demand_Forecast])
+Forecast Variance (Units) = [Total Units Sold]-[Total Forecast]
+Forecast Variance % = DIVIDE([Forecast Variance (Units)],[Total Forecast],0)
