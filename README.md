@@ -2,8 +2,20 @@
 
 An end-to-end portfolio project exploring inventory, replenishment, supplier performance and demand trends using Python, SQL/MySQL, Power BI and Excel.
 
+## Dashboard previews
+
+### Executive Overview
+![CHAINIQ Executive Overview](dashboard/images/executive-overview.webp)
+
+### Inventory & Replenishment
+![CHAINIQ Inventory and Replenishment](dashboard/images/inventory-replenishment.webp)
+
+### Supplier & Demand Analytics
+![CHAINIQ Supplier and Demand Analytics](dashboard/images/supplier-demand-analytics.webp)
+
 ## Project contents
 - `dashboard/CHAINIQ_Three_Page_Dashboard.html` — interactive three-page dashboard (Plotly; internet required to load charts).
+- `dashboard/images/` — dashboard preview screenshots.
 - `analysis/` — exported business analysis tables.
 - `powerbi/CHAINIQ_theme.json` — Power BI theme.
 - `powerbi/CHAINIQ_measures.dax` — suggested DAX measures.
@@ -23,7 +35,7 @@ Key results: 1,829,979 units sold; average supplier lead time 7.98 days; 4,787 d
 - The native Power BI .pbix file is not included; it must be saved from Power BI Desktop.
 
 ## Open the dashboard
-Download or open `dashboard/CHAINIQ_Three_Page_Dashboard.html` in Chrome or Edge. Internet access is required for Plotly charts.
+Open `dashboard/CHAINIQ_Three_Page_Dashboard.html` in Chrome or Edge. Internet access is required for Plotly charts.
 
 ## Power BI
 Import the source CSV via Home → Get data → Text/CSV, then import the theme from View → Themes → Browse for themes. The DAX file contains measures to create in the model.
