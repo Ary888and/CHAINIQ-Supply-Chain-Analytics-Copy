@@ -5,13 +5,13 @@ An end-to-end portfolio project exploring inventory, replenishment, supplier per
 ## Dashboard previews
 
 ### Executive Overview
-![CHAINIQ Executive Overview](dashboard/images/executive-overview.webp)
+![CHAINIQ Executive Overview](<dashboard/images/Screenshot 2026-12-16 230238.png>)
 
 ### Inventory & Replenishment
-![CHAINIQ Inventory and Replenishment](dashboard/images/inventory-replenishment.webp)
+![CHAINIQ Inventory and Replenishment](<dashboard/images/Screenshot 2026-12-16 230252.png>)
 
 ### Supplier & Demand Analytics
-![CHAINIQ Supplier and Demand Analytics](dashboard/images/supplier-demand-analytics.webp)
+![CHAINIQ Supplier and Demand Analytics](<dashboard/images/Screenshot 2026-12-16 230315.png>)
 
 ## Project contents
 - `dashboard/CHAINIQ_Three_Page_Dashboard.html` — interactive three-page dashboard (Plotly; internet required to load charts).
